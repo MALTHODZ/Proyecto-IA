@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hextech-light: #C8AA6E;
+  --color-hextech-dark: #785A28;
+  --color-surface-base: #0A1428;
+  --color-surface-raised: #010A13;
+  --color-surface-panel: #111A2E;
+  --color-brand-blue: #0AC8B9;
+  --color-brand-purple: #B233FF;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-base text-slate-200 antialiased font-sans;
+    background-image: radial-gradient(circle at 50% -20%, #1e3a5f 0%, var(--color-surface-base) 80%);
+    background-attachment: fixed;
+    color-scheme: dark;
+  }
+}
